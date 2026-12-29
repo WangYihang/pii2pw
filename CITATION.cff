@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: PII2PW
+abstract: "Turns personal information (name, birthday, phone number, places and so on) into a ranked wordlist of likely passwords."
+authors:
+  - family-names: Wang
+    given-names: Yihang
+date-released: "2017-06-08"
+repository-code: https://github.com/WangYihang/pii2pw
+url: https://pii2pw.pages.dev/
